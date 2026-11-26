@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EDuvance</title>
+    <script>
+      // GitHub Pages SPA fallback: remember the deep link, then load the app
+      // from the site root. The base path is injected at build time.
+      ;(function () {
+        var base = '__EDUVANCE_BASE_PATH__';
+        sessionStorage.setItem('redirectPath', location.pathname + location.search + location.hash);
+        var prefix = base && base !== '/' ? base.replace(/\/$/, '') : '';
+        location.replace(location.origin + prefix + '/index.html');
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Memuat EDuvance…</p>
+  </body>
+</html>
